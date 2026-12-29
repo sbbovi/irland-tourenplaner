@@ -1,0 +1,52 @@
+TourenPlaner360 – Navi Lite 0.1.0 (Testversion)
+===============================================
+
+Für das alte iPad mit iOS 9.3.6. Ergänzung zur Version 1.6.2.
+
+INSTALLATION
+1. ZIP entpacken.
+2. In GitHub den Ordner öffnen, aus dem TourenPlaner360 bereitgestellt wird
+   (dort, wo index.html und sw.js liegen).
+3. NUR navi-lite.html als zusätzliche Datei in diesen Ordner hochladen und committen.
+   index.html, sw.js und die vorhandenen Dateien bleiben unverändert.
+4. Warten, bis GitHub Pages die Seite veröffentlicht hat.
+5. Die bisherige TourenPlaner360-Adresse auf dem alten iPad öffnen. Am Ende des
+   Verzeichnispfades navi-lite.html ergänzen (falls die Adresse mit index.html
+   endet, index.html durch navi-lite.html ersetzen).
+   Beispiel nur für den Fall, dass die App direkt in der Domain-Wurzel liegt:
+   https://sbbovi.github.io/navi-lite.html
+6. Zunächst auf „Mit Beispieltour testen“ tippen. Der App-Link am Wegpunkt
+   sollte das installierte Google Maps öffnen. Dann GPS-Test starten.
+7. Zurück zur Anmeldung: vorhandene E-Mail und Passwort von TourenPlaner360
+   verwenden. Das ist NICHT die Google-Anmeldung.
+8. Eine Reise und Tagestour auswählen. Gesamte Tour per Google Maps öffnen
+   oder die einzelnen Wegpunkte direkt in der App aufrufen.
+
+WICHTIG
+- Cloud-Daten werden NUR gelesen. Die Testversion sendet keine Änderungen an
+  Reisen oder Wegpunkten; das Konto bleibt für die bestehende App nutzbar.
+- Anmeldung ausschließlich per HTTPS. Kein Passwort oder Sitzungstoken im
+  Offline-Speicher. Wenn man die Ansicht schließt, wird der Sitzungstoken lokal
+  verworfen (keine Abmeldung anderer Geräte).
+- „Offline-Kopie speichern“ legt eine ausdrücklich bestätigte unverschlüsselte
+  Kopie aller geladenen Reisen, Wegpunkte, POIs und Streckensummen im Browser ab,
+  ohne Dokumente, Routengeometrie oder Zugangsdaten. Die lokale Kopie kann ohne
+  erneute Anmeldung geöffnet werden; nur das eigene, geschützte iPad benutzen.
+  „Offline-Kopie löschen“ entfernt die Kopie auf diesem Gerät. Bei Anmeldung mit
+  einem anderen Konto wird die bisherige Kopie verworfen.
+- iOS 9 unterstützt keine Service Worker. Deshalb ist nicht garantiert, dass die
+  Webseite nach dem Schließen des Browsers ohne Internet erneut geöffnet werden
+  kann. Seite vorab öffnen und im Flugmodus mit WLAN aus (GPS separat prüfen)
+  testen; im Urlaub bei Bedarf den iPhone-Hotspot benutzen. Die Google-Maps-App
+  benötigt für die Navigation eventuell Internet und eigene Offline-Karten.
+- Google Maps berechnet selbst neu; die ORS-Route, Fahrzeugabmessungen und
+  Vermeidungsoptionen werden NICHT garantiert. Zwischenziele können von der
+  alten Google-Maps-Version begrenzt werden. Im Zweifel die einzelnen Wegpunkte
+  nacheinander starten. Keine automatische Weiterleitung während der Fahrt.
+- Diese Version verwendet JavaScript nach ES5 und XMLHttpRequest, keine modernen
+  Browser-Skripte oder externen Bibliotheken. Syntax, Datenmodell, Anmeldung und
+  Lesezugriff wurden lokal mit simulierten Antworten getestet; der reale Login,
+  TLS-Kompatibilität mit dem alten iPad, App-Links und Offlinebetrieb sind noch
+  nicht auf iOS 9 verifiziert.
+- Falls die Anmeldung fehlschlägt: Bildschirmfoto der Statusmeldung schicken.
+  Keine Passwörter oder Zugriffstoken an ChatGPT senden.
